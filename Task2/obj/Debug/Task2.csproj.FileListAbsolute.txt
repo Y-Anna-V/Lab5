@@ -1,0 +1,7 @@
+C:\Users\Anna\Desktop\Домашка_ИТМО\Lab5\Task2\bin\Debug\Task2.exe.config
+C:\Users\Anna\Desktop\Домашка_ИТМО\Lab5\Task2\bin\Debug\Task2.exe
+C:\Users\Anna\Desktop\Домашка_ИТМО\Lab5\Task2\bin\Debug\Task2.pdb
+C:\Users\Anna\Desktop\Домашка_ИТМО\Lab5\Task2\obj\Debug\Task2.csproj.AssemblyReference.cache
+C:\Users\Anna\Desktop\Домашка_ИТМО\Lab5\Task2\obj\Debug\Task2.csproj.CoreCompileInputs.cache
+C:\Users\Anna\Desktop\Домашка_ИТМО\Lab5\Task2\obj\Debug\Task2.exe
+C:\Users\Anna\Desktop\Домашка_ИТМО\Lab5\Task2\obj\Debug\Task2.pdb
