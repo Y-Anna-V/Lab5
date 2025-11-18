@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{67DAB3B1-9DA6-4FA8-8A89-4A33D04E2787}|Task4\\Task4.csproj|C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8BC05D2E-619D-4016-8552-9E0D95F8FCBD}|Task6\\Task6.csproj|c:\\users\\anna\\desktop\\\u0434\u043E\u043C\u0430\u0448\u043A\u0430_\u0438\u0442\u043C\u043E\\lab5\\task6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC05D2E-619D-4016-8552-9E0D95F8FCBD}|Task6\\Task6.csproj|solutionrelative:task6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67DAB3B1-9DA6-4FA8-8A89-4A33D04E2787}|Task4\\Task4.csproj|c:\\users\\anna\\desktop\\\u0434\u043E\u043C\u0430\u0448\u043A\u0430_\u0438\u0442\u043C\u043E\\lab5\\task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{67DAB3B1-9DA6-4FA8-8A89-4A33D04E2787}|Task4\\Task4.csproj|solutionrelative:task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0CFFE4CB-3C7D-4513-8F37-E18D1E0A1D5C}|Task5\\Task5.csproj|c:\\users\\anna\\desktop\\\u0434\u043E\u043C\u0430\u0448\u043A\u0430_\u0438\u0442\u043C\u043E\\lab5\\task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0CFFE4CB-3C7D-4513-8F37-E18D1E0A1D5C}|Task5\\Task5.csproj|C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0CFFE4CB-3C7D-4513-8F37-E18D1E0A1D5C}|Task5\\Task5.csproj|solutionrelative:task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -30,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,33 +42,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\Task6\\Program.cs",
+              "RelativeDocumentMoniker": "Task6\\Program.cs",
+              "ToolTip": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\Task6\\Program.cs",
+              "RelativeToolTip": "Task6\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAWwEcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T17:50:52.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\Task5\\Program.cs",
               "RelativeDocumentMoniker": "Task5\\Program.cs",
               "ToolTip": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\Task5\\Program.cs",
               "RelativeToolTip": "Task5\\Program.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAiwCMAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwDIAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-17T17:27:28.263Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\Task4\\Program.cs",
               "RelativeDocumentMoniker": "Task4\\Program.cs",
               "ToolTip": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\Task4\\Program.cs",
               "RelativeToolTip": "Task4\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAADwvxUAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-17T17:14:00.32Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\Task3\\Program.cs",
               "RelativeDocumentMoniker": "Task3\\Program.cs",
@@ -76,7 +93,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\Task2\\Program.cs",
               "RelativeDocumentMoniker": "Task2\\Program.cs",
@@ -88,7 +105,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Anna\\Desktop\\\u0414\u043E\u043C\u0430\u0448\u043A\u0430_\u0418\u0422\u041C\u041E\\Lab5\\Task1\\Program.cs",
               "RelativeDocumentMoniker": "Task1\\Program.cs",

@@ -19,7 +19,7 @@ namespace Task4
                 Console.Write("{0} ", array[i]);
             }
             Console.WriteLine("");
-            for (int i = 1; i < 20; i += 2)
+            for (int i = 1; i < 20; i += 2)     // Тут я исходила из идеи, что четные места относительного среднего человека, у которого нумерация элементов идет с 1
             {
                 if (array[i] > 0 && array[i] % 2 != 0)
                 {
